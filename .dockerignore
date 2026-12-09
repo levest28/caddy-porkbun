@@ -1,0 +1,3 @@
+# Keep the build context minimal; the image needs no repository files.
+*
+!Dockerfile
