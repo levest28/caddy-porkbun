@@ -11,6 +11,5 @@ Built by GitHub Actions and published to private GHCR package
   `IMAGE_REF=ghcr.io/levest28/caddy-porkbun@sha256:...`.
 - After a push, copy `source` and `IMAGE_REF` into
   `ansible/builds/pins/caddy-porkbun.json`, run `scripts/check-pins`, commit,
-  and apply the consumer scope (`homelab`, `hub_caddy`,
-  `memorialogy_vps_caddy`). Consumed by the homelab, hub and Memorialogy VPS
-  Caddy stacks; never pin by tag.
+  and apply the consumer scope (`homelab`, `hub_caddy`). Consumed by the
+  homelab and hub Caddy stacks; never pin by tag.
